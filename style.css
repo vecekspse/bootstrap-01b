@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Freckle+Face&family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+:root {
+    --bs-body-font-family: "Mali", cursive;    
+    --bs-heading-font: "Freckle Face", cursive;    
+    --bs-success-rgb: 3, 167, 110;
+    --my-color: #FF45e2;
+}
+
+body {
+    font-family: "Mali", cursive;  
+    font-style: normal;    
+}
+
+.btn-bd-primary {
+  --bs-btn-color: var(--bs-white);
+  --bs-btn-bg: #FF00FF;
+  --bs-btn-border-color: #FF00FF;
+  --bs-btn-hover-color:#FFF;
+  --bs-btn-hover-bg: #edb1ed;
+  --bs-btn-hover-border-color: #edb1ed;
+}
+
+.display-1 {
+    font-family: var(--bs-heading-font);
+}
+
+.my-mesh {
+    background-color:hsla(0,100%,50%,1);
+    background-image:
+        radial-gradient(at 40% 20%, hsla(112,100%,74%,1) 0px, transparent 50%),
+        radial-gradient(at 80% 0%, hsla(189,100%,56%,1) 0px, transparent 50%),
+        radial-gradient(at 0% 50%, hsla(355,100%,93%,1) 0px, transparent 50%),
+        radial-gradient(at 80% 50%, hsla(340,100%,76%,1) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, hsla(22,100%,77%,1) 0px, transparent 50%),
+        radial-gradient(at 80% 100%, hsla(242,100%,70%,1) 0px, transparent 50%),
+        radial-gradient(at 0% 0%, hsla(343,100%,76%,1) 0px, transparent 50%);
+}
